@@ -1,0 +1,102 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MITHUN AEROSPACE TECHNOLOGIES</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,sans-serif;background:#07111f;color:#edf5ff;line-height:1.6}
+header{padding:22px 8%;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #20344c}
+.logo{font-weight:bold;color:#36d9ff;font-size:19px}
+nav a{color:#d8e8f8;text-decoration:none;margin-left:18px;font-size:13px}
+.hero{padding:95px 8%;background:radial-gradient(circle at 80% 30%,#123d60,#07111f 60%)}
+.tag{color:#36d9ff;letter-spacing:3px;font-size:12px}
+h1{font-size:clamp(36px,7vw,65px);line-height:1.1;margin:20px 0}
+h1 span{color:#36d9ff}
+.hero p{color:#b4c6d9;max-width:570px;margin-bottom:25px}
+.btn{display:inline-block;background:#36d9ff;color:#06111d;padding:12px 22px;border-radius:5px;text-decoration:none;font-weight:bold}
+section{padding:65px 8%}
+h2{font-size:30px;margin-bottom:15px}
+.muted{color:#a9bbcf}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;margin-top:28px}
+.card{background:#101f32;border:1px solid #263c54;border-radius:10px;padding:24px}
+.card h3{color:#36d9ff;margin-bottom:10px}
+.dashboard{background:#0c192a}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:15px;margin:25px 0}
+.stat{background:#14263b;padding:20px;border-radius:8px}
+.stat strong{display:block;font-size:27px;color:#36d9ff}
+.stat small{color:#a9bbcf}
+button{padding:11px 17px;background:#36d9ff;border:0;border-radius:5px;font-weight:bold;cursor:pointer}
+#message{color:#36d9ff;margin-top:15px}
+footer{padding:25px 8%;border-top:1px solid #20344c;color:#9fb2c8;font-size:13px}
+@media(max-width:600px){header{align-items:flex-start;gap:12px;flex-direction:column}nav a{margin:0 12px 0 0}}
+</style>
+</head>
+<body>
+<header>
+<div class="logo">MITHUN AEROSPACE</div>
+<nav>
+<a href="#about">About</a>
+<a href="#technology">Technology</a>
+<a href="#dashboard">Dashboard</a>
+</nav>
+</header>
+
+<div class="hero">
+<div class="tag">INDIA • SPACE • TECHNOLOGY</div>
+<h1>Beyond Earth.<br><span>Beyond Limits.</span></h1>
+<p>Exploring the power of satellite intelligence to understand our changing planet. Building technology for a smarter future.</p>
+<a class="btn" href="#technology">Explore Our Vision</a>
+</div>
+
+<section id="about">
+<div class="tag">WHO WE ARE</div>
+<h2>Our Mission</h2>
+<p class="muted">MITHUN AEROSPACE TECHNOLOGIES is an early-stage aerospace technology initiative focused on satellite data, Earth observation and intelligent geospatial solutions.</p>
+</section>
+
+<section id="technology">
+<div class="tag">WHAT WE ARE BUILDING</div>
+<h2>Our Technology</h2>
+<div class="cards">
+<div class="card"><h3>Satellite Intelligence</h3><p class="muted">Explore Earth observation data and understand changes across locations.</p></div>
+<div class="card"><h3>Change Detection</h3><p class="muted">Study how land and infrastructure change over time using satellite datasets.</p></div>
+<div class="card"><h3>Geospatial Analytics</h3><p class="muted">Turn location-based information into useful visual insights.</p></div>
+</div>
+</section>
+
+<section class="dashboard" id="dashboard">
+<div class="tag">PRODUCT PREVIEW</div>
+<h2>Satellite Intelligence Dashboard</h2>
+<p class="muted">An early interface concept. The figures below are sample demo values, not real satellite observations.</p>
+<div class="stats">
+<div class="stat"><strong>03</strong><small>Demo locations</small></div>
+<div class="stat"><strong>02</strong><small>Sample datasets</small></div>
+<div class="stat"><strong>01</strong><small>Prototype status</small></div>
+</div>
+<button onclick="showMessage()">Test Dashboard</button>
+<p id="message"></p>
+</section>
+
+<section>
+<div class="tag">OUR VISION</div>
+<h2>Building the Future with Data</h2>
+<p class="muted">Our first milestone is a learning prototype using openly available Earth observation data. We aim to grow through research, testing and responsible innovation.</p>
+</section>
+
+<footer>
+<strong>MITHUN AEROSPACE TECHNOLOGIES</strong><br>
+Beyond Earth. Beyond Limits.<br>
+<small>Early-stage independent technology initiative • 2026</small>
+</footer>
+
+<script>
+function showMessage(){
+document.getElementById("message").textContent =
+"Dashboard interface is working! Satellite data integration is our next development milestone.";
+}
+</script>
+</body>
+</html>
